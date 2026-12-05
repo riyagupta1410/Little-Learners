@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7ff;
+    color: #333;
+    transition: 0.3s;
+}
+
+header {
+    background: linear-gradient(135deg, #6c63ff, #9b8cff);
+    color: white;
+    padding: 40px 7%;
+}
+
+.hero {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.hero img {
+    width: 400px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #6c63ff;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: #5148d8;
+}
+
+.hero button {
+    background: white;
+    color: #6c63ff;
+}
+
+nav {
+    background: white;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.section {
+    display: none;
+    animation: fade 0.5s;
+}
+
+.section.active {
+    display: block;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.section > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card,
+.food-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover,
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.card img,
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3,
+.food-card h3 {
+    margin: 18px 10px 8px;
+}
+
+.card p,
+.food-card p {
+    padding: 0 15px 20px;
+}
+
+.emoji {
+    font-size: 70px;
+    padding: 25px;
+}
+
+.quote {
+    margin-top: 30px;
+    padding: 25px;
+    background: #fff3cd;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.study-box,
+.quiz-box {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.study-box h3 {
+    margin-bottom: 20px;
+}
+
+.study-box label {
+    display: block;
+    padding: 15px;
+    margin: 10px 0;
+    background: #f2f2ff;
+    border-radius: 10px;
+}
+
+.study-box input {
+    margin-right: 10px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 20px;
+    background: #ddd;
+    border-radius: 20px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: #6c63ff;
+    transition: 0.5s;
+}
+
+#progressText {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.quiz-box {
+    text-align: center;
+}
+
+.quiz-box h3 {
+    margin-bottom: 25px;
+}
+
+.quiz-box button {
+    margin: 5px;
+}
+
+#quizResult {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.todo-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.todo-box input {
+    width: 60%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+#taskList {
+    max-width: 650px;
+    margin: auto;
+}
+
+#taskList li {
+    list-style: none;
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.delete {
+    background: #ff4d4d;
+    padding: 7px 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #6c63ff;
+    color: white;
+}
+
+
+/* DARK MODE */
+
+.dark {
+    background: #181824;
+    color: white;
+}
+
+.dark nav,
+.dark .card,
+.dark .food-card,
+.dark .study-box,
+.dark .quiz-box,
+.dark #taskList li {
+    background: #272738;
+    color: white;
+}
+
+.dark .study-box label {
+    background: #35354a;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .todo-box {
+        flex-direction: column;
+    }
+
+    .todo-box input {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Life & Study Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <div>
+            <h1>🌈 Kids Life & Study Helper</h1>
+            <p>Learn • Play • Eat Healthy • Stay Happy</p>
+            <button onclick="startLearning()">🚀 Start Learning</button>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80"
+             alt="Kids studying">
+    </div>
+</header>
+
+<nav>
+    <button onclick="showSection('home')">🏠 Home</button>
+    <button onclick="showSection('study')">📚 Study</button>
+    <button onclick="showSection('food')">🥗 Food</button>
+    <button onclick="showSection('play')">⚽ Play</button>
+    <button onclick="showSection('quiz')">🧠 Quiz</button>
+    <button onclick="showSection('todo')">✅ Tasks</button>
+    <button onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="section active">
+
+    <h2>Welcome, Little Explorer! 👋</h2>
+    <p>Let's make today productive and fun!</p>
+
+    <div class="cards">
+
+        <div class="card" onclick="showSection('study')">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=500&q=80">
+            <h3>📚 Study Time</h3>
+            <p>Learn something new every day.</p>
+        </div>
+
+        <div class="card" onclick="showSection('food')">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=500&q=80">
+            <h3>🥗 Healthy Food</h3>
+            <p>Eat healthy and grow strong.</p>
+        </div>
+
+        <div class="card" onclick="showSection('play')">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=500&q=80">
+            <h3>⚽ Play & Exercise</h3>
+            <p>Stay active and energetic.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=500&q=80">
+            <h3>😴 Good Sleep</h3>
+            <p>Sleep well and feel fresh.</p>
+        </div>
+
+    </div>
+
+    <div class="quote">
+        ⭐ "Every day is a new opportunity to learn something amazing!"
+    </div>
+
+</section>
+
+
+<!-- STUDY -->
+<section id="study" class="section">
+
+    <h2>📚 Study Zone</h2>
+
+    <div class="study-box">
+
+        <h3>Today's Study Goals</h3>
+
+        <label>
+            <input type="checkbox" onchange="updateProgress()">
+            Mathematics
+        </label>
+
+        <label>
+            <input type="checkbox" onchange="updateProgress()">
+            Science
+        </label>
+
+        <label>
+            <input type="checkbox" onchange="updateProgress()">
+            English
+        </label>
+
+        <label>
+            <input type="checkbox" onchange="updateProgress()">
+            Computer
+        </label>
+
+        <div class="progress-container">
+            <div id="progress"></div>
+        </div>
+
+        <p id="progressText">Progress: 0%</p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOD -->
+<section id="food" class="section">
+
+    <h2>🥗 Healthy Food</h2>
+
+    <div class="cards">
+
+        <div class="food-card" onclick="foodMessage('Fruits')">
+            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=500&q=80">
+            <h3>🍎 Fruits</h3>
+            <p>Apples, bananas, oranges and mangoes.</p>
+        </div>
+
+        <div class="food-card" onclick="foodMessage('Vegetables')">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80">
+            <h3>🥦 Vegetables</h3>
+            <p>Carrot, spinach, broccoli and more.</p>
+        </div>
+
+        <div class="food-card" onclick="foodMessage('Milk')">
+            <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=500&q=80">
+            <h3>🥛 Milk</h3>
+            <p>Milk and dairy products support growth.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PLAY -->
+<section id="play" class="section">
+
+    <h2>⚽ Play & Exercise</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">⚽</div>
+            <h3>Football</h3>
+            <p>Play for 30 minutes.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🏃</div>
+            <h3>Running</h3>
+            <p>Run and stay active.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🚴</div>
+            <h3>Cycling</h3>
+            <p>Enjoy outdoor cycling.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ -->
+<section id="quiz" class="section">
+
+    <h2>🧠 Fun Quiz</h2>
+
+    <div class="quiz-box">
+
+        <h3>What is 5 + 5?</h3>
+
+        <button onclick="checkAnswer(10)">10</button>
+        <button onclick="checkAnswer(15)">15</button>
+        <button onclick="checkAnswer(20)">20</button>
+
+        <p id="quizResult"></p>
+
+    </div>
+
+</section>
+
+
+<!-- TODO -->
+<section id="todo" class="section">
+
+    <h2>✅ My Daily Tasks</h2>
+
+    <div class="todo-box">
+
+        <input id="taskInput"
+               type="text"
+               placeholder="Enter your task...">
+
+        <button onclick="addTask()">Add Task</button>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+</section>
+
+</main>
+
+
+<footer>
+    <p>🌟 Learn Today • Grow Tomorrow 🌟</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
